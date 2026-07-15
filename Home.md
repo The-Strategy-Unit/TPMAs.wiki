@@ -1,1 +1,1 @@
-Welcome to the TPMAs wiki!
+This wiki is intended for internal use only. It is intended to provide internal guidance for those working with the TPMA definitions and data across the Strategy Unit. 
