@@ -8,6 +8,10 @@ https://github.com/The-Strategy-Unit/hes_processing
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw_data
 
+## raw_data tables to aggregated_ tables
+
+https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
+
 ## raw_data tables to default tables
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
