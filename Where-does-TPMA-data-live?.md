@@ -75,3 +75,7 @@ TMPA analysis doesn't always need other data.
 Difficulties can arise when slight changes to the TPMA definitions are needed to be analysed, for example the TMPA may say 28 days but the analysis needs the same logic but with 29 days. Further to that the existing agreed TPMA data needs to go back into UDAL to be compared as UDAL doesn't have a facility to extract the data for analysis.
 
 Code used for reproducing TMPAs https://github.com/The-Strategy-Unit/nhp_data/tree/28e223627090c5ec49d54b2d4d0a8f34ea39be1a/src/nhp/data/raw_data/mitigators to produce new TPMA, aggregating at provider level, standardising functions from NHP_data python package to apply the logic to replicates.
+
+Standardisation of TPMAs: https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/direct_standardisation_of_tpmas.html
+
+UDAL use of python/R bespoke packages can require more work than local use can be.
