@@ -50,13 +50,19 @@ _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/agg
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
 
 ## Step (5): default tables to inputs data parquet files
+* Data is extracted from UDAL into a Parquet file format so it can be used outside of UDAL.
+* The data is separated into two outputs, Inputs Data and Model Data. Step 5 focuses on Inputs Data. 
+* The pipeline is run twice, (1) grouped at provider level, (2) grouped at local authority level.
+* Granularity (in-depthness) note: ICB level is not included in the pipeline, with the smallest geography currently being LSOA11 (2011 census boundaries), as the updated 2021 LSOA census boundaries have not yet been adopted.
+* These are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
 
-This step converts the TPMAs into age-sex standardised rates and stores them as parquet files, accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
+_Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inputs_data
 
-https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inputs_data
+## Step (6): default tables to model data parquet files
+* Data is extracted from UDAL into a Parquet file format so it can be used outside of UDAL.
+* The data is separated into two outputs, Inputs Data and Model Data. Step 6 focuses on Model Data.
+*  Unaggregated counts in the default table format (which is by provider), are used directly by the NHP model.
+* There is not a conversion into age-sex standardised rates, as this table retains the defauly table structure.
+* The parquet files are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
 
-## default tables to model data parquet files
-
-This step extracts the default tables, splits it by acute provider, and stores them as parquet files. The parquet files are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
-
-https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/model_data
+_Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/model_data
