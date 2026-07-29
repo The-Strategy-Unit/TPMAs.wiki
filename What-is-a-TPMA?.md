@@ -4,11 +4,15 @@ Can we collate links to various explanations on what TPMAs are, here?
 
 TPMA stands for... 
 
+## What can I do with TPMAs?
 
-## Academic papers
+## How have TPMAs changed over time?
+
+## How can I find out more?
+### Academic papers
 
 - Links
 
-## Presentations
+### Presentations
 
 - Links
