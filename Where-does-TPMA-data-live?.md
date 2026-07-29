@@ -3,6 +3,8 @@ we also want to record inputs-data and model-data as well as the tables on UDAL,
 
 ## What is the difference between the NHP model data and the TPMA explorer data?
 
+What do we mean by "rates" and how do these relate / how are these used in the Inputs app and/or the TPMA Explorer app?
+
 
 ## Where is the data for the TPMA explorer and how do I access it?
 
