@@ -19,6 +19,7 @@ https://github.com/The-Strategy-Unit/nhp_data/wiki/Data-Structure
 
 ## Is there a central repository for data about the TPMAs, e.g. codes and categories?
 
+Might not be the definitive answer but the [NHP documentation](https://connect.strategyunitwm.nhs.uk/nhp/project_information/modelling_methodology/activity_mitigators/inpatient_activity_mitigators.html) has information on TPMAs with descriptions.
 
 ## Where are the layperson descriptions of the TPMAs, including references?
 
