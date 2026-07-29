@@ -16,11 +16,25 @@ This data isn't different or separate to NHP model for outputs. The inputs pipel
 
 ### Parquet files 
 
+It's possible to use the R package azkit (maintained by SU) to access the data:
+
+```
+container <- azkit::get_container(
+  # Ask for this value, put it in .Renviron
+  Sys.getenv("AZ_INPUTS_CONTAINER")
+) 
+
+rates <- azkit::read_azure_parquet(
+  container,
+  "vX.Y/provider/rates.parquet"
+)
+```
+
 ### Tables on UDAL
 
 https://github.com/The-Strategy-Unit/nhp_data/wiki/Data-Structure
 
-In UDAL, udal_lake_mart.newhospitalprograme.default_apc_mitigators has data on TPMA, you can join to `udal_lake_mart.newhospitalprograme.default_apcto get patient/spell info. From that, data is aggregrated and standardised to create the data that goes into the tpma_explorer. That data is not stored in UDAL though.
+In UDAL, `udal_lake_mart.newhospitalprograme.default_apc_mitigators` has data on TPMA, you can join to `udal_lake_mart.newhospitalprograme.default_apc` to get patient/spell info. From that, data is aggregated and standardised to create the data that goes into the tpma_explorer. That data is not stored in UDAL though.
 
 ## Is there a central repository for data about the TPMAs, e.g. codes and categories?
 
@@ -43,3 +57,11 @@ Wonder if this section should live under "What is a TPMA?" ?
 And how useful are these?
 
 [TODO] link to other page about where the data originates before the models.
+
+## Difficulties with data access
+
+Some data is on UDAL, some isn't but analysis requires combining of the two data locations. Ideal would be to be in both places but that could create syncing issues. Data needs to be on UDAL to be used and cannot be brought out to do that work.
+
+TMPA analysis doesn't always need other data.
+
+Difficulties can arise when slight changes to the TPMA definitions are needed to be analysed, for example the TMPA may say 28 days but the analysis needs the same logic but with 29 days. 
