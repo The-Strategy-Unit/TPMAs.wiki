@@ -5,6 +5,8 @@ Can we collate links to various explanations on what TPMAs are, here?
 TPMA stands for... 
 
 It's a clinical perspective (not a patient perspective)
+Activity which could plausibly done outside of a hospital
+What does _potentially_ mean here
 
 ## What can I do with TPMAs?
 
