@@ -24,3 +24,7 @@ Might not be the definitive answer but the [NHP documentation](https://connect.s
 ## Where are the layperson descriptions of the TPMAs, including references?
 
 Wonder if this section should live under "What is a TPMA?" ?
+
+## Where do the technical / code definitions of the TPMAs live?
+
+And how useful are these?
