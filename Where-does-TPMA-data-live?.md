@@ -6,6 +6,8 @@ we also want to record inputs-data and model-data as well as the tables on UDAL,
 
 ## Where is the data for the TPMA explorer and how do I access it?
 
+(Link to TPMA explorer app itself: [Explore opportunities to reduce hospital care](https://connect.strategyunitwm.nhs.uk/tpma-explorer/))
+
 
 ## Where is the NHP model data and how do I access it?
 
