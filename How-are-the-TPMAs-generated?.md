@@ -9,19 +9,19 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing [outdated - @tomjemm
 
 ## Step (2): hes_* tables to raw_data tables
 * Still at episode level, but many useful columns are added to support downstream processing. 
-* New columns include: 
+* There are many new columns, all detailed in the scripts. These include: 
 1. Maternity episode type (re-derived, as UDAL does not include the HES-derived version)
 2. Primary diagnosis
 3. Primary procedure
-4. Treatment specialty groupings (TRESPEF)
-5. Delivery/Birth flags
+4. Treatment specialty groupings (e.g. tretspef_grouped)
+5. Delivery/Birth flags (e.g. maternity_delivery_in_spell)
 * There is also a simple true/false flag for whether a procedure was administered in the episode or not, which makes it easier to filter activity later on in the pipeline. 
 * Key filters applied at this step are: 
-1. Mental health providers are removed (using the ERIC dataset) to prevent extremely Length-of-Stay (LoS) records skewing results.
+1. Mental health providers are removed (using the ERIC dataset) to prevent extremely long Length-of-Stay (LoS) records skewing results as some TPMAs are calculated using the mean LOS
 2. Well baby episodes are removed (minimal medical intervention).
 3. Unfinished episodes are removed (patient still admitted at the time the data was submitted to SUS).
 * Independent sector providers are retained at this step.
-* This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
+* ℹ️ This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
 
 ### Episode vs. Spell explained
 * A spell= full hospital stay from admission to discharge. But a spell can contain multiple episodes (one per consultant/care change)
@@ -45,14 +45,18 @@ _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/agg
 ## Step (4): raw_data tables to default tables
 * Filters to acute NHS providers only, and excludes independent sector providers.
 * This is the recommended table for most TPMA-related analysis work.
-* Raw data tables (which retain the independent sector providers) are available for more granular (in-depth) or research uses cases.
+* The upstream raw data tables (which retain the independent sector providers) are available for more granular (in-depth) or research use cases.
 
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
 
 ## Step (5): default tables to inputs data parquet files
 
+This step converts the TPMAs into age-sex standardised rates and stores them as parquet files, accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
+
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inputs_data
 
 ## default tables to model data parquet files
+
+This step extracts the default tables, splits it by acute provider, and stores them as parquet files. The parquet files are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/model_data
