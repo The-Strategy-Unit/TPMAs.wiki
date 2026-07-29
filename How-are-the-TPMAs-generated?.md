@@ -43,10 +43,13 @@ _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
 
 ## Step (4): raw_data tables to default tables
+* Filters to acute NHS providers only, and excludes independent sector providers.
+* This is the recommended table for most TPMA-related analysis work.
+* Raw data tables (which retain the independent sector providers) are available for more granular (in-depth) or research uses cases.
 
-https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
+_Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
 
-## default tables to inputs data parquet files
+## Step (5): default tables to inputs data parquet files
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inputs_data
 
