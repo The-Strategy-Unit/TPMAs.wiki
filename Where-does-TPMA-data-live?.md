@@ -3,6 +3,14 @@ we also want to record inputs-data and model-data as well as the tables on UDAL,
 
 ## What is the difference between the NHP model data and the TPMA explorer data?
 
+Same source underlying, same manipulation but TPMA is aggregated and standardised for rates accounting for population structures (age/sex standardised). This allows TPMA to also be shared publicly in an app whilst NHP model data is more granular for specific Provider work and available only to the Provider that owns that data.
+
+By Provider this can mean originally hospitals but this has been (perhaps will be) expanded to ICBs or other types of provider areas. There are restrictions on what statistics are available, for example rates. Boundaries for areas do change in the NHS/Public health and these may affect underlying data that is available. Providers are also Trusts but there are also individual hospitals. Some areas have multiple hospital sites and specialities within a geography.
+
+TMPA data though is not downloadable or available in bulk. 
+
+TPMAs are in the NHP model data.
+
 What do we mean by "rates" and how do these relate / how are these used in the Inputs app and/or the TPMA Explorer app?
 
 
