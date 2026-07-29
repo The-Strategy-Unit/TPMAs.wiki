@@ -6,6 +6,10 @@ TPMA stands for...
 
 ## What can I do with TPMAs?
 
+Appropriate uses:
+
+Where not to use them:
+
 ## How have TPMAs changed over time?
 
 ## How can I find out more?
