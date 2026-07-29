@@ -10,6 +10,7 @@ What do we mean by "rates" and how do these relate / how are these used in the I
 
 (Link to TPMA explorer app itself: [Explore opportunities to reduce hospital care](https://connect.strategyunitwm.nhs.uk/tpma-explorer/))
 
+This data isn't different or separate to NHP model for outputs. The inputs pipeline generates all the data (includes rates) goes to Azure (central repository for data) and then is presented in these apps. 
 
 ## Where is the NHP model data and how do I access it?
 
@@ -18,6 +19,8 @@ What do we mean by "rates" and how do these relate / how are these used in the I
 ### Tables on UDAL
 
 https://github.com/The-Strategy-Unit/nhp_data/wiki/Data-Structure
+
+In UDAL, udal_lake_mart.newhospitalprograme.default_apc_mitigators has data on TPMA, you can join to `udal_lake_mart.newhospitalprograme.default_apcto get patient/spell info. From that, data is aggregrated and standardised to create the data that goes into the tpma_explorer. That data is not stored in UDAL though.
 
 ## Is there a central repository for data about the TPMAs, e.g. codes and categories?
 
@@ -38,3 +41,5 @@ Wonder if this section should live under "What is a TPMA?" ?
 ## Where do the technical / code definitions of the TPMAs live?
 
 And how useful are these?
+
+[TODO] link to other page about where the data originates before the models.
