@@ -36,7 +36,7 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw_data
 
 ## Step (3): raw_data tables to aggregated_ tables
-* Outpatients and  A&E data are aggregated (grouped by characteristics such as age, sex, ethinicty, ICB, with activity counts summed). This is reduce data volume and memory requirements. 
+* Outpatients and  A&E data are aggregated (grouped by characteristics such as age, sex, ethinicty, ICB, and with activity counts summed). This is to reduce data volume and memory requirements. 
 * Individual-level detail is lost at this point (meaning things like appointment dates).
 * Inpatients are never aggregated, and always remain at record level.
 
