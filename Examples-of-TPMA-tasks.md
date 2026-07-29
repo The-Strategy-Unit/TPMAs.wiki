@@ -31,10 +31,22 @@ consultant_to_consultant_reduction_adult_surgical_data_2425 = provider_tpma.filt
 display(consultant_to_consultant_reduction_adult_surgical_data_2425)
 ```
 
-
-
-
 ### R Studio
+
+The below code will do the equivalent in R studio without needing to log into UDAL Data Bricks. You need {azkit} to be installed and require the environment variables `AZ_STORAGE_EP` loaded to run `azkit::read_azure_parquet`
+
+``` 
+container <- azkit::get_container("inputs-data") 
+provider_rates <- azkit::read_azure_parquet(
+  container,
+  "v5.2/provider/rates.parquet"
+)
+
+consultant_to_consultant_reduction_adult_surgical_2425 <- provider_rates |> 
+  dplyr::filter(
+    fyear==202425,
+    strategy=="consultant_to_consultant_reduction_adult_surgical")
+```
 
 ## Get a count of beddays for a specific TPMA / provider / baseline year
 
