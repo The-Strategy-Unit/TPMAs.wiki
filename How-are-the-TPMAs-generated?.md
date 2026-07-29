@@ -77,4 +77,5 @@ _Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/mod
 ### Discussion Points
 * Clinical coding nuance: Although the last episode in a spell should contain all dignoses from across the spell, the ordering is determined by clinical coding rules. This means that primary diagnosis= main reason for stay, which may differ from the original admission reason. 
 * Mental health exclusion: The NHP model is designed for acute activity, which means that mental health patients (including forensic units with decade-long stays) would skew Length-of-Stay (LoS) calculations. This is why they are removed. 
-* Independent sector data: 
+* Independent sector data: NHS commissioned activity completed by independent sector providers is included, but privately funded activity is not. 
+* Geography: The minimum geography is LSOA level as age-standardisation becomes unreliable at very small geographies.
