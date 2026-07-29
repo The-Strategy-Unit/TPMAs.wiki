@@ -66,3 +66,13 @@ _Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inp
 * The parquet files are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
 
 _Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/model_data
+
+## Additional Information
+
+### Pipeline Orchestration
+* All scripts (except the very first HES cleaning step- Step (1)), are hosted in the open NHP GitHub repo.
+* Scripts are linked together and run in a defined order via configuration files on UDAL.
+* The pipeline is automated, which means that it is not designed for ad-hoc manual execution (doing it yourself). This means that if you simply copy and paste the scripts into a notebook, the likelihood is that this will not work. 
+
+### Discussion Points
+
