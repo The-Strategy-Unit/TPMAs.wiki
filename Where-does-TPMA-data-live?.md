@@ -16,7 +16,7 @@ This data isn't different or separate to NHP model for outputs. The inputs pipel
 
 ### Parquet files 
 
-It's possible to use the R package azkit (maintained by SU) to access the data:
+It's possible to use the R package [azkit](https://github.com/The-Strategy-Unit/azkit) (maintained by SU) to access the data:
 
 ```
 container <- azkit::get_container(
