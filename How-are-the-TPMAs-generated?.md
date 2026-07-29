@@ -17,7 +17,7 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing
 5. Delivery/Birth flags
 * There is also a simple true/false flag for whether a procedure was administered in the episode or not, which makes it easier to filter activity later on in the pipeline. 
 * Key filters applied at this step are: 
-1. Mental health providers are removed (using the ERIC dataset) to prevent extremely long-of-stay (LoS) records skewing results.
+1. Mental health providers are removed (using the ERIC dataset) to prevent extremely Length-of-Stay (LoS) records skewing results.
 2. Well baby episodes are removed (minimal medical intervention).
 3. Unfinished episodes are removed (patient still admitted at the time the data was submitted to SUS).
 * Independent sector providers are retained at this step.
@@ -26,16 +26,23 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing
 ### Episode vs. Spell explained
 * A spell= full hospital stay from admission to discharge. But a spell can contain multiple episodes (one per consultant/care change)
 * The pipeline uses the last episode in the spell because:
-1. It should 
+1. It should contain the most complete ICD-10 diagnosis coding. 
+2. Length-of-Stay (LoS) is only known at discharge. 
+3. Modelling at admission-avoidance level requires spell-level thinking, not individual episode-level. 
+4. Data integrity issues (e.g. hospitals changing EPR systems, breaking spell ID continuity) making the joining of first and last episodes unreliable.
+5. Known limitation: primary diagnosis at last episode may differ from the reason for original admission. This is acknowledged as a known trade-off. 
+6. Inpatients remain at individual record (unaggregated) level throughout.
 
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw_data
 
 ## Step (3): raw_data tables to aggregated_ tables
+* Outpatients and  A&E data are aggregated (grouped by characteristics such as age, sex, ethinicty, ICB, with activity counts summed). This is reduce data volume and memory requirements. 
+* Individual-level detail is lost at this point (meaning things like appointment dates).
+* Inpatients are never aggregated, and always remain at record level.
 
+_Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
 
-https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
-
-## raw_data tables to default tables
+## Step (4): raw_data tables to default tables
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/default
 
