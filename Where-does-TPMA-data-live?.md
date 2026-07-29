@@ -27,6 +27,8 @@ This repository has the intention of being a central place to get the data, desc
 
 ## Where are the layperson descriptions of the TPMAs, including references?
 
+How do we ensure that the English descriptions/definitions of the TPMAs get updated if and when the code definitions of the TPMAs change?
+
 Wonder if this section should live under "What is a TPMA?" ?
 
 ## Where do the technical / code definitions of the TPMAs live?
