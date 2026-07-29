@@ -63,7 +63,7 @@ _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/inp
 * The data is separated into two outputs, Inputs Data and Model Data. Step 6 focuses on Model Data.
 *  Unaggregated counts in the default table format (which is by provider), are used directly by the NHP model.
 * There is not a conversion into age-sex standardised rates, as this table retains the defauly table structure.
-* The parquet files are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
+* These are accessible on UDAL Databricks or via MLCSU Azure Blob Storage (see https://github.com/The-Strategy-Unit/TPMAs/wiki/Where-does-TPMA-data-live%3F)
 
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/model_data
 
