@@ -4,6 +4,8 @@ Can we collate links to various explanations on what TPMAs are, here?
 
 TPMA stands for... 
 
+It's a clinical perspective (not a patient perspective)
+
 ## What can I do with TPMAs?
 
 Appropriate uses:
