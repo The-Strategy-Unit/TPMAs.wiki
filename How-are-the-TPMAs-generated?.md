@@ -20,11 +20,12 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing
 1. Mental health providers are removed (using the ERIC dataset) to prevent extremely long-of-stay (LoS) records skewing results.
 2. Well baby episodes are removed (minimal medical intervention).
 3. Unfinished episodes are removed (patient still admitted at the time the data was submitted to SUS).
-
+* Independent sector providers are retained at this step.
+* This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
 
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw_data
 
-## raw_data tables to aggregated_ tables
+## Step (3): raw_data tables to aggregated_ tables
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
 
