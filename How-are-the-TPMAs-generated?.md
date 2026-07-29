@@ -69,10 +69,12 @@ _Link: _https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/mod
 
 ## Additional Information
 
-### Pipeline Orchestration
+### Pipeline Overview
 * All scripts (except the very first HES cleaning step- Step (1)), are hosted in the open NHP GitHub repo.
 * Scripts are linked together and run in a defined order via configuration files on UDAL.
 * The pipeline is automated, which means that it is not designed for ad-hoc manual execution (doing it yourself). This means that if you simply copy and paste the scripts into a notebook, the likelihood is that this will not work. 
 
 ### Discussion Points
-
+* Clinical coding nuance: Although the last episode in a spell should contain all dignoses from across the spell, the ordering is determined by clinical coding rules. This means that primary diagnosis= main reason for stay, which may differ from the original admission reason. 
+* Mental health exclusion: The NHP model is designed for acute activity, which means that mental health patients (including forensic units with decade-long stays) would skew Length-of-Stay (LoS) calculations. This is why they are removed. 
+* Independent sector data: 
