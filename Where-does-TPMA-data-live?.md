@@ -16,7 +16,7 @@ This data isn't different or separate to NHP model for outputs. The inputs pipel
 
 ### Parquet files 
 
-It's possible to use the R package [azkit](https://github.com/The-Strategy-Unit/azkit) (maintained by SU) to access the data:
+It's possible to use the R package azkit (maintained by SU) to access the data:
 
 ```
 container <- azkit::get_container(
@@ -64,4 +64,6 @@ Some data is on UDAL, some isn't but analysis requires combining of the two data
 
 TMPA analysis doesn't always need other data.
 
-Difficulties can arise when slight changes to the TPMA definitions are needed to be analysed, for example the TMPA may say 28 days but the analysis needs the same logic but with 29 days. 
+Difficulties can arise when slight changes to the TPMA definitions are needed to be analysed, for example the TMPA may say 28 days but the analysis needs the same logic but with 29 days. Further to that the existing agreed TPMA data needs to go back into UDAL to be compared as UDAL doesn't have a facility to extract the data for analysis.
+
+Code used for reproducing TMPAs https://github.com/The-Strategy-Unit/nhp_data/tree/28e223627090c5ec49d54b2d4d0a8f34ea39be1a/src/nhp/data/raw_data/mitigators to produce new TPMA, aggregating at provider level, standardising functions from NHP_data python package to apply the logic to replicates.
