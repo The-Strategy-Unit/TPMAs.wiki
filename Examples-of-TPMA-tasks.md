@@ -21,14 +21,14 @@ display(provider_tpma)
 
 # if we want to focus on consultant_to_consultant_reduction_adult_surgical in 202425
 
-consultant_to_consultant_reduction_adult_surgical_data = provider_tpma.filter(
+consultant_to_consultant_reduction_adult_surgical_data_2425 = provider_tpma.filter(
     F.col("strategy") == "consultant_to_consultant_reduction_adult_surgical"
     ).filter(
         F.col("fyear") == 202425
     )
 
 # the resultant table is just for this tpma in 202425 and the `crude` and `std_rate` columns give the rate, with one row per provider
-display(consultant_to_consultant_reduction_adult_surgical_data)
+display(consultant_to_consultant_reduction_adult_surgical_data_2425)
 ```
 
 
