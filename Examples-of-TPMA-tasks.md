@@ -78,7 +78,6 @@ apc_filtered = default_apc.join(
 # to get the count of bed days, sum (`speldur` + 1) (this is to account for the fact `speldur` is the date diff and a same day discharge would be counted as zero)
 # this gives us a count of bed days in scope of chosen TPMA per fyear and provider
 bed_days_sum = apc_filtered.groupBy(F.col("fyear"), F.col("provider")).agg(F.sum(F.col("speldur") + 1).alias("total_bed_days"))
-display(bed_days_sum)
 
 display(bed_days_sum)
 ```
