@@ -6,7 +6,7 @@
 
 ## How fixed are TPMAs - what can we change and when?
 
-Are they "sacred"?
-How do we approach amendments when there is a need to revise the definitions?
-What are the pitfalls of this?
-How do we clearly version control the TPMA definitions (in English and in code (Python/PySpark?)) ?
+- Are they "sacred"?
+- How do we approach amendments when there is a need to revise the definitions?
+- What are the pitfalls of this?
+- How do we clearly version control the TPMA definitions (in English and in code (Python/PySpark?)) ?
