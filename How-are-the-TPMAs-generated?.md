@@ -2,7 +2,7 @@ This should include a map of all the different data layers and what gets cleaned
 
 ## Step (1): UDAL HES data to hes_* tables
 * Raw data is recieved from NHS England via UDAL (a secure NHS data platform), and is accessed for pipeline development via Databricks.
-* Raw NHSE HES data requires restructuring before it can be used, and this step normalises it into a structured table called NES_apc.
+* Raw NHSE HES data requires restructuring before it can be used, and this step normalises it into a structured table called HES_apc.
 * The resulting HES_apc tables are only available to Strategy Unit (SU) colleagues and sits upstream of the open GitHub repo.
  
 _Link:_ https://github.com/The-Strategy-Unit/hes_processing
@@ -23,9 +23,15 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing
 * Independent sector providers are retained at this step.
 * This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
 
+### Episode vs. Spell explained
+* A spell= full hospital stay from admission to discharge. But a spell can contain multiple episodes (one per consultant/care change)
+* The pipeline uses the last episode in the spell because:
+1. It should 
+
 _Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/raw_data
 
 ## Step (3): raw_data tables to aggregated_ tables
+
 
 https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/aggregated_data
 
