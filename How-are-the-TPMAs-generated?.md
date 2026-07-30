@@ -21,7 +21,7 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing [outdated - @tomjemm
 2. Well baby episodes are removed (minimal medical intervention).
 3. Unfinished episodes are removed (patient still admitted at the time the data was submitted to SUS).
 * Independent sector providers are retained at this step.
-* ℹ️ This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
+ℹ️ This is also where Types of Potentially Mitigatable Activity (TPMAs) are flagged on individual rows.
 
 ### Episode vs. Spell explained
 * A spell= full hospital stay from admission to discharge. But a spell can contain multiple episodes (one per consultant/care change)
