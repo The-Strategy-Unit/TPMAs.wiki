@@ -17,7 +17,7 @@ _Link:_ https://github.com/The-Strategy-Unit/hes_processing [outdated - @tomjemm
 5. Delivery/Birth flags (e.g. maternity_delivery_in_spell)
 * There is also a simple true/false flag for whether a procedure was administered in the episode or not, which makes it easier to filter activity later on in the pipeline. 
 * Key filters applied at this step are: 
-1. Mental health providers are removed (using the ERIC dataset) to prevent extremely long Length-of-Stay (LoS) records skewing results as some TPMAs are calculated using the mean LOS
+1. Mental health providers are removed (using the ERIC dataset) to prevent extremely long Length-of-Stay (LoS) records skewing results as some TPMAs are calculated using the mean LoS
 2. Well baby episodes are removed (minimal medical intervention).
 3. Unfinished episodes are removed (patient still admitted at the time the data was submitted to SUS).
 * Independent sector providers are retained at this step.
