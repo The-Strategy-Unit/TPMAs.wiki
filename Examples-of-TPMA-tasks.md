@@ -31,7 +31,7 @@ consultant_to_consultant_reduction_adult_surgical_data_2425 = provider_tpma.filt
 display(consultant_to_consultant_reduction_adult_surgical_data_2425)
 ```
 
-### R Studio
+### R Studio (not on UDAL)
 
 The below code will do the equivalent in R studio without needing to log into UDAL Data Bricks. You need {azkit} to be installed and require the environment variables `AZ_STORAGE_EP` loaded to run `azkit::read_azure_parquet`
 
