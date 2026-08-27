@@ -5,7 +5,7 @@ This should include a map of all the different data layers and what gets cleaned
 * Raw NHSE HES data requires restructuring before it can be used, and this step normalises it into a structured table called HES_apc.
 * The resulting HES_apc tables are only available to Strategy Unit (SU) colleagues and sits upstream of the open GitHub repo.
  
-_Link:_ https://github.com/The-Strategy-Unit/hes_processing [outdated - @tomjemmett to update]
+_Link:_ https://github.com/The-Strategy-Unit/nhp_data/tree/main/src/nhp/data/hes
 
 ## Step (2): hes_* tables to raw_data tables
 * Still at episode level, but many useful columns are added to support downstream processing. 
