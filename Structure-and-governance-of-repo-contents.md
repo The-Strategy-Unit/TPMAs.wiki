@@ -45,6 +45,7 @@ flowchart TD
 ## Content of files
 
 ### tpma-lookup.csv
+
 This is the main metadata file covering all current and previous TPMAs.
 The elements I suggest this file retains are:
 
@@ -63,17 +64,25 @@ This would remove the current columns of active from/to, which are currently mod
 Tagged commits should allow the version history to be used to understand historical model version: TPMA version links.
 
 ### Grouping files
+
 Each type of novel grouping beyond those in the tpma-lookup.csv would be added to this folder as a separate CSV with only 2 columns; 'code' and 'group'. 
 This file should be named according to a TBD sensible naming convention.
 
 ### Code files
-I've not checked with the team if this is feasible/desirable, but ideally we'd keep the 'official' complete version of the code that specifies each TPMA in a separate file in this folder, as a .py name using the TPMA code.
+
+I've not checked with the team if this is feasible/desirable, but ideally we'd keep the 'official' complete version of the code that specifies each TPMA in a separate file in this folder, as a .py named using the TPMA code.
 Code would then be read in to wherever needed and would always be the most up to date version.
 
 ### Descriptions
+
 These markdown files should live in their own folder within /resources/.  
 The are simple markdown, no YAML, no code.
 Each file is named using only the TPMA code.
+Description files need to be altered when a) small changes e.g. typos need to be fixed, or b) substantial changes are made. 
+The latter a deemed 'substantial' if they would require users to revisit the alignment of proposed/planned interventions to the TPMA definition.
+In this instance, the TPMA would effectively be replaced with a new one (as determined in the governance document that will be linked here in due course).
+In this way, the historical descriptions will be retained and linked with a retired TPMA code, thereby allowing for version control.
+The small (e.g. typo) changes in the first example above likely do not need to be tracked in the same way, so versioning the text changes here is sufficient through commits without any other special considerations.
 
 ## Ownership
 
